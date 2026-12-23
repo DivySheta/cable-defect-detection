@@ -1,0 +1,42 @@
+{
+  "data_root": "./cable",
+  "img_size": 64,
+  "grayscale": false,
+  "val_fraction": 0.2,
+  "test_fraction": 0.2,
+  "seed": 0,
+  "augment": true,
+  "aug_hflip": true,
+  "aug_vflip": true,
+  "aug_rotation_deg": 15.0,
+  "aug_color_jitter": 0.15,
+  "aug_gauss_noise_std": 0.03,
+  "dense_hidden": [
+    512,
+    128
+  ],
+  "dense_dropout": 0.4,
+  "dense_batchnorm": true,
+  "cnn_channels": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "cnn_kernel": 3,
+  "cnn_head_hidden": 128,
+  "cnn_dropout": 0.4,
+  "cnn_batchnorm": true,
+  "optimizer": "adam",
+  "lr": 0.0005,
+  "beta1": 0.9,
+  "beta2": 0.999,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "epochs": 60,
+  "early_stopping_patience": 12,
+  "out_dir": "./results",
+  "ckpt_dir": "./checkpoints",
+  "num_workers": 0,
+  "device": "auto"
+}

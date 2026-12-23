@@ -1,0 +1,44 @@
+{
+  "dense": {
+    "accuracy": 0.68,
+    "error_rate": 0.31999999999999995,
+    "balanced_accuracy": 0.618421052631579,
+    "precision_notok": 0.375,
+    "recall_notok": 0.5,
+    "f1_notok": 0.42857142857142855,
+    "n_params": 6359041,
+    "train_time_s": 24.140231370925903,
+    "best_epoch": 20,
+    "confusion": [
+      [
+        42,
+        15
+      ],
+      [
+        9,
+        9
+      ]
+    ]
+  },
+  "cnn": {
+    "accuracy": 0.7866666666666666,
+    "error_rate": 0.21333333333333337,
+    "balanced_accuracy": 0.7646198830409356,
+    "precision_notok": 0.5416666666666666,
+    "recall_notok": 0.7222222222222222,
+    "f1_notok": 0.6190476190476191,
+    "n_params": 556401,
+    "train_time_s": 47.64463949203491,
+    "best_epoch": 38,
+    "confusion": [
+      [
+        46,
+        11
+      ],
+      [
+        5,
+        13
+      ]
+    ]
+  }
+}

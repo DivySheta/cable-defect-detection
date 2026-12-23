@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.zip
+
+# Dataset (download it from MVTec)
+cable/
+Dataset/
+
+# Trained models: only the small CNN is kept in the repo
+checkpoints/*
+!checkpoints/cnn.pt
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+quick_results/
+quick_checkpoints/
